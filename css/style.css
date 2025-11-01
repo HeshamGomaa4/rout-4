@@ -1,0 +1,102 @@
+:root {
+  --main-bg: #24353f;
+  --main-color: #00d5ff;
+  --hover-color: #00e1ff;
+  --text-color: #ffffff;
+  --label-color: #ffffffc0;
+  --alert-bg: rgba(255, 0, 0, 0.15);
+  --alert-text: #ffb3b3;
+}
+
+/* ============================ */
+
+body {
+  background-color: var(--main-bg);
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-color);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+h3 {
+  color: var(--main-color);
+}
+
+label {
+  color: var(--label-color);
+}
+
+.card {
+  background-color: var(--main-bg);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.6);
+  width: 100%;
+  max-width: 400px;
+}
+
+.card h3, 
+.card h2 {
+  color: var(--main-color);
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+
+.form-control {
+  background-color: transparent;
+  border: 1px solid var(--main-color);
+  color: var(--main-color);
+  border-radius: 4px;
+}
+
+.form-control:focus {
+  background-color: transparent;
+  box-shadow: 0 0 8px var(--hover-color);
+  border-color: var(--hover-color);
+  color: var(--hover-color);
+}
+
+input::placeholder {
+  color: var(--hover-color);
+  opacity: 0.5;
+}
+
+/* buttons */
+.btn-primary {
+  background-color: transparent;
+  border: 1px solid var(--main-color);
+  color: var(--main-color);
+  transition: all 0.3s ease-in-out;
+}
+
+.btn-primary:hover {
+  background-color: var(--main-color);
+  color: var(--text-color);
+}
+
+/* links */
+a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--hover-color);
+  text-decoration: underline;
+}
+
+/* alerts */
+.alert {
+  background-color: var(--alert-bg);
+  border: none;
+  color: var(--alert-text);
+  text-align: center;
+  font-size: 14px;
+  border-radius: 5px;
+  padding: 10px;
+}
